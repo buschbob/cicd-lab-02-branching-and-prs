@@ -7,6 +7,11 @@
     "/overview": {
       "title": "Lab 02",
       "viewPath": "pages/overview"
+    },
+    
+      "/silo line detail": {  
+        "title": "Lab 02",
+      "viewPath": "pages/v2-silo-detail"
     }
   },
   "sharedDocks": {}
